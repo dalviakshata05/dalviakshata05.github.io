@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akshata Dalvi | Data Science & Business Analytics Portfolio</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Portfolio of Akshata Dalvi. Master's in Business Analytics student at Virginia Tech, specializing in Data Science, Cybersecurity, and Business Intelligence.">
+  <meta name="keywords" content="Akshata Dalvi, Data Science, Business Analytics, Cybersecurity, Virginia Tech, Portfolio, Python, SQL, Tableau">
+  <meta name="author" content="Akshata Dalvi">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Akshata Dalvi | Data Science & Analytics Portfolio">
+  <meta property="og:description" content="Explore my portfolio showcasing business intelligence, data modeling, climate analytics, and cybersecurity solutions.">
+  
+  <!-- Style Sheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Custom Cursor Trailer -->
+  <div id="custom-cursor"></div>
+  <div id="custom-cursor-dot"></div>
+
+  <!-- Header Navigation -->
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#" class="logo" id="nav-logo">
+          Akshata<span>.</span>
+        </a>
+        
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#extra">Involvement</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        
+        <div class="nav-actions">
+          <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle dark/light theme">
+            <!-- Moon Icon (Dark Mode Trigger) -->
+            <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <!-- Sun Icon (Light Mode Trigger) -->
+            <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="4.22" x2="19.78" y2="5.64"></line>
+            </svg>
+          </button>
+          
+          <button class="mobile-nav-toggle" id="mobile-menu-toggle" aria-label="Toggle menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-tag">Welcome to my space</div>
+          <h1 class="hero-title">
+            Hi, I'm <span>Akshata Dalvi</span>
+          </h1>
+          <p class="hero-subtitle">MSBA Candidate & Data Science Practitioner</p>
+          <p class="hero-desc">
+            Bridging the gap between raw data complexities, business intelligence, and cybersecurity. Specializing in regression modeling, predictive insights, and secure analytical systems.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              View My Work
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+          </div>
+        </div>
+        
+        <div class="hero-visual">
+          <div class="visual-sphere"></div>
+          <div class="hero-profile-container">
+            <img src="akshata_headshot.png" alt="Akshata Dalvi" class="hero-profile-image" fetchpriority="high">
+          </div>
+          <div class="visual-card">
+            <h2 class="visual-card-title">Profile Summary</h2>
+            <div class="visual-card-stats">
+              <div class="stat-item">
+                <span class="stat-label">Education</span>
+                <span class="stat-val">VT MSBA '26</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-label">GPA (BTech)</span>
+                <span class="stat-val">3.77 / 4.0</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-label">Specializations</span>
+                <span class="stat-val">Data & Cyber</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-label">Main Tools</span>
+                <span class="stat-val">Python, SQL, Tableau</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="reveal">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Background</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      
+      <div class="about-grid">
+        <div class="about-info">
+          <p class="about-bio">
+            I am a highly motivated analyst with a diverse background covering computer science, cybersecurity, and global business analytics. I enjoy transforming intricate datasets into clean, actionable intelligence dashboards that enable business decisions.
+          </p>
+          <p class="about-bio">
+            My double-major roots in technical computer science, coupled with advanced training in business metrics, allow me to communicate technical findings directly to business stakeholders. Whether deploying machine learning models in Python or performing vulnerability assessments, I focus on delivering tangible, quantifiable business value.
+          </p>
+          
+          <div style="margin-top: 1rem;">
+            <a href="AKSHATA_RESUME_NEW.pdf" target="_blank" class="btn btn-primary" id="resume-download">
+              Download Resume (PDF)
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+            </a>
+          </div>
+        </div>
+        
+        <div class="education-timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-meta">
+              <span class="timeline-date">2024 - 2026</span>
+              <span class="timeline-grade">GPA: 3.61</span>
+            </div>
+            <h3 class="timeline-title">MSBA – Global Business Analytics</h3>
+            <p class="timeline-subtitle">Virginia Polytechnic Institute and State University</p>
+            <p class="timeline-desc">Focusing on regression modeling, customer sentiment databases, predictive modeling, and strategic marketing optimization analytics.</p>
+          </div>
+          
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-meta">
+              <span class="timeline-date">2024 - 2025</span>
+              <span class="timeline-grade">GPA: 3.30</span>
+            </div>
+            <h3 class="timeline-title">BIT Cybersecurity</h3>
+            <p class="timeline-subtitle">Virginia Polytechnic Institute and State University</p>
+            <p class="timeline-desc">Studies in data protection, access controls, database querying, network security frameworks, and risk mitigations.</p>
+          </div>
+          
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-meta">
+              <span class="timeline-date">2020 - 2024</span>
+              <span class="timeline-grade">GPA: 3.77</span>
+            </div>
+            <h3 class="timeline-title">BTech Computer Science & Data Science</h3>
+            <p class="timeline-subtitle">Mukesh Patel School of Technology Management & Engineering</p>
+            <p class="timeline-desc">Foundational training in software engineering, statistics, advanced database schemas, and mathematical modeling techniques.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills / Analytics Hub Section -->
+  <section id="skills" class="reveal" style="background-color: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Interactive Hub</span>
+        <h2 class="section-title">Skills & Analytics Hub</h2>
+      </div>
+      
+      <div class="analytics-grid">
+        <div class="analytics-intro">
+          <p class="about-bio">
+            As a data analyst, I love creating clean visualizations. Use this **Interactive Analytics Sandbox** to see how core data science models run dynamically.
+          </p>
+          
+          <div class="analytics-tabs">
+            <button class="tab-btn active" id="tab-regression">Linear Regression</button>
+            <button class="tab-btn" id="tab-clustering">K-Means Clustering</button>
+          </div>
+          
+          <div class="skills-list">
+            <div class="skill-category">
+              <h4 class="skill-category-title">Data Analytics</h4>
+              <div class="skill-items">
+                <span class="skill-badge">Regression</span>
+                <span class="skill-badge">Clustering</span>
+                <span class="skill-badge">A/B Testing</span>
+                <span class="skill-badge">PCA</span>
+              </div>
+            </div>
+            
+            <div class="skill-category">
+              <h4 class="skill-category-title">Tools & Languages</h4>
+              <div class="skill-items">
+                <span class="skill-badge">Python</span>
+                <span class="skill-badge">SQL</span>
+                <span class="skill-badge">Tableau</span>
+                <span class="skill-badge">Excel</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Interactive Dashboard Box -->
+        <div class="dashboard-box">
+          <div class="dashboard-header">
+            <div class="dashboard-title">
+              <div class="dashboard-dot-indicator"></div>
+              <span id="dashboard-model-name">Linear Regression Model</span>
+            </div>
+            <div class="dashboard-controls">
+              <button class="dash-btn" id="dash-random-btn">Add Points</button>
+              <button class="dash-btn" id="dash-clear-btn">Clear</button>
+            </div>
+          </div>
+          
+          <div class="canvas-container">
+            <canvas id="analytics-canvas"></canvas>
+            <div class="canvas-instruction" id="canvas-hint">Click on the graph to add custom data points!</div>
+          </div>
+          
+          <div class="dashboard-footer">
+            <div class="footer-stat">
+              <div class="footer-stat-val" id="stat-1">-</div>
+              <div class="footer-stat-lbl" id="lbl-1">Slope (m)</div>
+            </div>
+            <div class="footer-stat">
+              <div class="footer-stat-val" id="stat-2">-</div>
+              <div class="footer-stat-lbl" id="lbl-2">Intercept (c)</div>
+            </div>
+            <div class="footer-stat">
+              <div class="footer-stat-val" id="stat-3">-</div>
+              <div class="footer-stat-lbl" id="lbl-3">R² Score</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="reveal">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Case Studies</span>
+        <h2 class="section-title">Selected Projects</h2>
+      </div>
+      
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card" data-project="greenchef">
+          <div class="project-card-header">
+            <span class="project-date">Business Analytics Consulting</span>
+            <div class="project-tags">
+              <span class="project-tag">Retention</span>
+              <span class="project-tag">KPIs</span>
+              <span class="project-tag">LLM</span>
+            </div>
+          </div>
+          <h3 class="project-title">Green Chef Operational Enhancement</h3>
+          <p class="project-desc">
+            Analyzed churn behaviors for 100K+ subscription customers. Built AI-enhanced executive dashboards merging sentiment patterns with core financial metrics, saving an estimated $4.68M in revenue.
+          </p>
+          <button class="project-link-btn">
+            View Details
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+        </div>
+        
+        <!-- Project 2 -->
+        <div class="project-card" data-project="studentfinancial">
+          <div class="project-card-header">
+            <span class="project-date">Academic Dashboard</span>
+            <div class="project-tags">
+              <span class="project-tag">Tableau</span>
+              <span class="project-tag">Excel</span>
+              <span class="project-tag">Survey Analysis</span>
+            </div>
+          </div>
+          <h3 class="project-title">Student Financial Well-Being Analytics</h3>
+          <p class="project-desc">
+            Created 7 interactive Tableau dashboards analyzing student financial stress factors using data from 127 student profiles, producing actionable budgeting policies.
+          </p>
+          <button class="project-link-btn">
+            View Details
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+        </div>
+        
+        <!-- Project 3 -->
+        <div class="project-card" data-project="climate">
+          <div class="project-card-header">
+            <span class="project-date">Data Science Model</span>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">PCA & Clustering</span>
+              <span class="project-tag">Risk Modeling</span>
+            </div>
+          </div>
+          <h3 class="project-title">Agricultural Adaptation Prediction</h3>
+          <p class="project-desc">
+            Constructed multi-variable predictive risk algorithms over 5,000+ environmental records. Used dimensional PCA and clustering to pinpoint high-risk zones.
+          </p>
+          <button class="project-link-btn">
+            View Details
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+        </div>
+        
+        <!-- Project 4 -->
+        <div class="project-card" data-project="bookmot">
+          <div class="project-card-header">
+            <span class="project-date">Internship</span>
+            <div class="project-tags">
+              <span class="project-tag">Business Intelligence</span>
+              <span class="project-tag">Data QA</span>
+              <span class="project-tag">Cross-functional</span>
+            </div>
+          </div>
+          <h3 class="project-title">Bookmot.com Data Science Intern</h3>
+          <p class="project-desc">
+            Maintained database structures for executive performance metrics, isolated critical data discrepancies, and automated reporting layouts.
+          </p>
+          <button class="project-link-btn">
+            View Details
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Involvement, Certifications & volunteering -->
+  <section id="extra" class="reveal" style="background-color: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Credentials</span>
+        <h2 class="section-title">Involvement & Certifications</h2>
+      </div>
+      
+      <div class="extra-grid">
+        <div class="certs-container">
+          <h3 class="timeline-title" style="margin-bottom: 2rem; display: flex; align-items: center; gap: 0.5rem;">
+            Certifications
+          </h3>
+          <div class="certs-grid">
+            <div class="cert-card">
+              <span class="cert-org">HubSpot Academy</span>
+              <h4 class="cert-title">Digital & Social Media Marketing</h4>
+              <span class="cert-date">Completed 2026</span>
+            </div>
+            
+            <div class="cert-card">
+              <span class="cert-org">LinkedIn Learning</span>
+              <h4 class="cert-title">Marketing Tools: AI in Marketing</h4>
+              <span class="cert-date">Completed 2026</span>
+            </div>
+            
+            <div class="cert-card">
+              <span class="cert-org">Kaggle Learn</span>
+              <h4 class="cert-title">Introduction to Python Programming</h4>
+              <span class="cert-date">Completed 2024</span>
+            </div>
+            
+            <div class="cert-card">
+              <span class="cert-org">Kaggle Learn</span>
+              <h4 class="cert-title">Advanced Python Scripting</h4>
+              <span class="cert-date">Completed 2023</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="vol-container">
+          <h3 class="timeline-title" style="margin-bottom: 2rem;">Leadership & Service</h3>
+          <div class="vol-list">
+            <div class="vol-card">
+              <span class="vol-org">Afroz Shah Foundation</span>
+              <h4 class="vol-role">Environmental Sustainability Volunteer</h4>
+              <p class="vol-desc">Collaborated with a team of 20+ volunteers on coastal waterway cleanup, beach debris collection, and mangrove ecological restorations.</p>
+            </div>
+            
+            <div class="vol-card">
+              <span class="vol-org">Virginia Tech Dining Services</span>
+              <h4 class="vol-role">Cashier Trainer & Support</h4>
+              <p class="vol-desc">Trained new personnel on cashier operations, cash audit sheets, balance verification, and guest relationship guidelines.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="reveal">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Let's Connect</span>
+        <h2 class="section-title">Contact Me</h2>
+      </div>
+      
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3 class="contact-info-title">Let's build something insightful together.</h3>
+          <p class="contact-info-desc">
+            I am always open to discussing new data opportunities, analytic project requests, dashboard consulting, or security assessments.
+          </p>
+          
+          <div class="contact-details">
+            <a href="mailto:dakshata@vt.edu" class="contact-item">
+              <div class="contact-icon-wrapper">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div class="contact-item-text">
+                <span class="contact-label">Email</span>
+                <span class="contact-val">dakshata@vt.edu</span>
+              </div>
+            </a>
+            
+            <a href="https://www.linkedin.com/in/akshatadalvivt" target="_blank" class="contact-item">
+              <div class="contact-icon-wrapper">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </div>
+              <div class="contact-item-text">
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-val">linkedin.com/in/akshatadalvivt</span>
+              </div>
+            </a>
+            
+            <div class="contact-item">
+              <div class="contact-icon-wrapper">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="contact-item-text">
+                <span class="contact-label">Location</span>
+                <span class="contact-val">Blacksburg, VA</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="contact-form-box">
+          <form id="portfolio-contact-form" onsubmit="event.preventDefault(); alert('Thank you for reaching out! Since this is a static site, this message form is simulated. Feel free to contact me directly at dakshata@vt.edu.'); this.reset();">
+            <div class="form-group">
+              <input type="text" class="form-input" id="form-name" placeholder=" " required>
+              <label for="form-name" class="form-label">Full Name</label>
+            </div>
+            
+            <div class="form-group">
+              <input type="email" class="form-input" id="form-email" placeholder=" " required>
+              <label for="form-email" class="form-label">Email Address</label>
+            </div>
+            
+            <div class="form-group">
+              <textarea class="form-input" id="form-message" placeholder=" " required></textarea>
+              <label for="form-message" class="form-label">Your Message</label>
+            </div>
+            
+            <button type="submit" class="btn btn-primary form-submit-btn">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-logo">Akshata<span>.</span></div>
+      <div class="footer-socials">
+        <a href="https://www.linkedin.com/in/akshatadalvivt" target="_blank" class="social-icon" aria-label="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+            <rect x="2" y="9" width="4" height="12"></rect>
+            <circle cx="4" cy="4" r="2"></circle>
+          </svg>
+        </a>
+        <a href="mailto:dakshata@vt.edu" class="social-icon" aria-label="Email">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+        </a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Akshata Dalvi. Built with passion & data.</p>
+    </div>
+  </footer>
+
+  <!-- Modal Case Study Detail overlay -->
+  <div class="modal-overlay" id="project-modal">
+    <div class="modal-content">
+      <button class="modal-close-btn" id="modal-close" aria-label="Close modal">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      
+      <div class="modal-header">
+        <div class="modal-date" id="modal-project-date">Project Date</div>
+        <h3 class="modal-title" id="modal-project-title">Project Title</h3>
+        <div class="modal-tags" id="modal-project-tags"></div>
+      </div>
+      
+      <div class="modal-body" id="modal-project-body">
+        <!-- Content will be injected dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
